@@ -1,0 +1,62 @@
+{
+  "application": {
+    "tolerance": 0.001
+  },
+  "machines_list": {
+    "TSUGAMI_P034": {
+      "kinematic_3D": "/img/TSUGAMI_P034.jpg",
+      "channels": [
+        {
+          "name": "channel_1",
+          "list_of_axis": ["X1", "Y1", "Z1"],
+          "list_of_tools": [
+            { "tool_name": "T1", "tool_type": 1, "i_vector": 0, "j_vector": 1, "k_vector": 0 },
+            { "tool_name": "T2", "tool_type": 1, "i_vector": 0, "j_vector": 1, "k_vector": 0 },
+            { "tool_name": "T3", "tool_type": 1, "i_vector": 0, "j_vector": 1, "k_vector": 0 },
+            { "tool_name": "T4", "tool_type": 1, "i_vector": 0, "j_vector": 1, "k_vector": 0 },
+            { "tool_name": "T5", "tool_type": 1, "i_vector": 0, "j_vector": 1, "k_vector": 0 }
+          ]
+        },
+        {
+          "name": "channel_2",
+          "list_of_axis": ["X1", "Y1", "Z1"],
+          "list_of_tools": [
+            { "tool_name": "T1", "tool_type": 1, "i_vector": 0, "j_vector": 1, "k_vector": 0 },
+            { "tool_name": "T2", "tool_type": 1, "i_vector": 0, "j_vector": 1, "k_vector": 0 },
+            { "tool_name": "T3", "tool_type": 1, "i_vector": 0, "j_vector": 1, "k_vector": 0 },
+            { "tool_name": "T4", "tool_type": 1, "i_vector": 0, "j_vector": 1, "k_vector": 0 },
+            { "tool_name": "T5", "tool_type": 1, "i_vector": 0, "j_vector": 1, "k_vector": 0 }
+          ]
+        }
+      ]
+    },
+
+    "TSUGAMI_B075": {
+      "kinematic_3D": "/img/TSUGAMI_B075.jpg",
+      "channels": [
+        {
+          "name": "channel_1",
+          "list_of_axis": ["X1", "Y1", "Z1"],
+          "list_of_tools": [
+            { "tool_name": "T1", "tool_type": 1, "i_vector": 0, "j_vector": 1, "k_vector": 0 },
+            { "tool_name": "T2", "tool_type": 1, "i_vector": 0, "j_vector": 1, "k_vector": 0 },
+            { "tool_name": "T3", "tool_type": 1, "i_vector": 0, "j_vector": 1, "k_vector": 0 },
+            { "tool_name": "T4", "tool_type": 1, "i_vector": 0, "j_vector": 1, "k_vector": 0 },
+            { "tool_name": "T5", "tool_type": 1, "i_vector": 0, "j_vector": 1, "k_vector": 0 }
+          ]
+        },
+        {
+          "name": "channel_2",
+          "list_of_axis": ["X1", "Y1", "Z1"],
+          "list_of_tools": [
+            { "tool_name": "T1", "tool_type": 1, "i_vector": 0, "j_vector": 1, "k_vector": 0 },
+            { "tool_name": "T2", "tool_type": 1, "i_vector": 0, "j_vector": 1, "k_vector": 0 },
+            { "tool_name": "T3", "tool_type": 1, "i_vector": 0, "j_vector": 1, "k_vector": 0 },
+            { "tool_name": "T4", "tool_type": 1, "i_vector": 0, "j_vector": 1, "k_vector": 0 },
+            { "tool_name": "T5", "tool_type": 1, "i_vector": 0, "j_vector": 1, "k_vector": 0 }
+          ]
+        }
+      ]
+    }
+  }
+}
